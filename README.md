@@ -1,3 +1,3 @@
-# Research Methods: E-Commerce AI
+# E-Commerce AI Research
 
-Research documentation and deliverables for the Research Methods for Computing and Technology module.
+Research study examining the application of Artificial Intelligence in e-commerce platforms, covering literature review, methodology, and analysis.
